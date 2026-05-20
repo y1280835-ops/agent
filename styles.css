@@ -1,0 +1,160 @@
+:root {
+  --bg: #0b1020;
+  --bg-alt: #111833;
+  --text: #e8ecf3;
+  --muted: #b4bfd3;
+  --primary: #6ea8fe;
+  --card: #131b38;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(11, 16, 32, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #1f2a4d;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.nav-links a:hover { color: var(--text); }
+
+.hero {
+  padding: 6rem 0 5rem;
+  background: radial-gradient(circle at top right, #23346c 0%, transparent 40%);
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 0;
+}
+
+.subtitle {
+  max-width: 50ch;
+  color: var(--muted);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.7rem 1rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #081027;
+}
+
+.btn-secondary {
+  border: 1px solid #2c3f7e;
+  color: var(--text);
+}
+
+.section { padding: 4rem 0; }
+.alt { background: var(--bg-alt); }
+
+h2 { margin-top: 0; font-size: 2rem; }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.chips span {
+  background: #1a254b;
+  color: #d4def4;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #243362;
+  border-radius: 0.8rem;
+  padding: 1rem;
+}
+
+.stack {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list a { color: var(--primary); }
+
+.footer {
+  padding: 1.2rem 0;
+  border-top: 1px solid #1f2a4d;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .nav-links { gap: 0.7rem; font-size: 0.92rem; }
+}
